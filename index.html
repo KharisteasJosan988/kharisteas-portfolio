@@ -83,42 +83,45 @@
             </div>
 
             <div class="feature-tabs fade-up" role="tablist">
-                <button class="feature-tab active" data-tab="dashboard" role="tab">QNN</button>
+                <button class="feature-tab active" data-tab="fnb" role="tab">Food and Beverage (web)</button>
+                <button class="feature-tab" data-tab="replay" role="tab">E-Commerce (web)</button>
                 <button class="feature-tab" data-tab="funnels" role="tab">SIBI</button>
                 <button class="feature-tab" data-tab="sdk" role="tab">Game Recommendation</button>
-                <button class="feature-tab" data-tab="replay" role="tab">E-Commerce (web)</button>
                 <button class="feature-tab" data-tab="privacy" role="tab">Star Classification</button>
+                <button class="feature-tab" data-tab="dashboard" role="tab">QNN</button>
             </div>
 
             <div class="feature-panels">
-                <!-- Panel 1: qnn -->
-                <div class="feature-panel active" data-panel="dashboard">
+                <!-- Panel 1: kedai mdp -->
+                <div class="feature-panel active" data-panel="fnb">
                     <div class="feature-text">
-                        <h3>Hybrid Quantum Neural Network vs ANN</h3>
+                        <h3>Kedai MDP (F&B) Web Application (Laravel)</h3>
                         <p>
-                            Comparative study of Artificial Neural Network (ANN) and Hybrid Quantum Neural Network (QNN)
-                            for classification tasks across multiple datasets.
+                            A web-based food and beverage ordering system developed using Laravel and MySQL.
+                            The application provides customer ordering features, shopping cart management,
+                            menu administration, and order processing with role-based access for administrators
+                            and customers.
+
                         </p>
                         <ul class="feature-bullets">
                             <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg> Conducted experiments on Wine Quality, Banknote Authentication, and Leukemia
-                                datasets</li>
+                                </svg>Built with Laravel 11, PHP, and MySQL following MVC architecture.</li>
                             <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg> Achieved 93.33% accuracy using QNN on high-dimensional Leukemia dataset</li>
+                                </svg>Implemented authentication, role-based access control, and account management.
+                            </li>
                             <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg> Evaluated models using accuracy, precision, recall, and F1-score under controlled
-                                conditions</li>
+                                </svg>Developed menu management, shopping cart, and order processing modules.</li>
                             <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg> Observed QNN outperforming ANN on high-dimensional data, while ANN remained
-                                efficient on lower-dimensional datasets</li>
+                                </svg>Designed relational database structures and performed testing to ensure system
+                                reliability.</li>
                         </ul>
                     </div>
                     <div class="feature-visual">
@@ -127,23 +130,67 @@
                         <div class="fv-body">
                             <div class="privacy-grid">
                                 <div class="privacy-card">
-                                    <img src="assets/images/qnn_1.png" alt="QNN Image" class="pc-image">
+                                    <img src="assets/images/fnb_1.png" alt="FNB Image" class="pc-image">
                                 </div>
                                 <div class="privacy-card">
-                                    <img src="assets/images/qnn_2.png" alt="QNN Image" class="pc-image">
+                                    <img src="assets/images/fnb_2.png" alt="FNB Image" class="pc-image">
                                 </div>
                                 <div class="privacy-card">
-                                    <img src="assets/images/qnn_3.png" alt="QNN Image" class="pc-image">
+                                    <img src="assets/images/fnb_3.png" alt="FNB Image" class="pc-image">
                                 </div>
                                 <div class="privacy-card">
-                                    <img src="assets/images/qnn_4.png" alt="QNN Image" class="pc-image">
+                                    <img src="assets/images/fnb_4.png" alt="FNB Image" class="pc-image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Panel 2: e-commerce -->
+                <div class="feature-panel" data-panel="replay">
+                    <div class="feature-text">
+                        <h3>E-Commerce Web App (Laravel)</h3>
+                        <p>Full-stack web application for smartphone sales with integrated shipping cost calculation.
+                        </p>
+                        <ul class="feature-bullets">
+                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg> Implemented core features: product listing, cart, checkout, and order management
+                            </li>
+                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg> Integrated RajaOngkir API for real-time shipping cost calculation</li>
+                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg> Designed relational database using MySQL and built admin panel for data
+                                management</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
+                                class="fv-dot"></span></div>
+                        <div class="fv-body">
+                            <div class="privacy-grid">
+                                <div class="privacy-card">
+                                    <img src="assets/images/ecom_1.png" alt="E-com Image" class="pc-image">
+                                </div>
+                                <div class="privacy-card">
+                                    <img src="assets/images/ecom_2.png" alt="E-com Image" class="pc-image">
+                                </div>
+                                <div class="privacy-card">
+                                    <img src="assets/images/ecom_3.png" alt="E-com Image" class="pc-image">
+                                </div>
+                                <div class="privacy-card">
+                                    <img src="assets/images/ecom_4.png" alt="E-com Image" class="pc-image">
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Panel 2: sibi -->
+                <!-- Panel 3: sibi -->
                 <div class="feature-panel" data-panel="funnels">
                     <div class="feature-text">
                         <h3>Sign Language Recognition (SIBI)</h3>
@@ -187,7 +234,7 @@
                     </div>
                 </div>
 
-                <!-- Panel 3: game -->
+                <!-- Panel 4: game -->
                 <div class="feature-panel" data-panel="sdk">
                     <div class="feature-text">
                         <h3>Game Recommendation System</h3>
@@ -225,51 +272,6 @@
                                 </div>
                                 <div class="privacy-card">
                                     <img src="assets/images/game_4.png" alt="Game Image" class="pc-image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Panel 4: e-commerce -->
-                <div class="feature-panel" data-panel="replay">
-                    <div class="feature-text">
-                        <h3>E-Commerce Web App (Laravel)</h3>
-                        <p>Full-stack web application for smartphone sales with integrated shipping cost calculation.
-                        </p>
-                        <ul class="feature-bullets">
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Implemented core features: product listing, cart, checkout, and order management
-                            </li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Integrated RajaOngkir API for real-time shipping cost calculation</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Designed relational database using MySQL and built admin panel for data
-                                management</li>
-                        </ul>
-                    </div>
-                    <div class="feature-visual">
-                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
-                                class="fv-dot"></span></div>
-                        <div class="fv-body">
-                            <div class="privacy-grid">
-                                <div class="privacy-card">
-                                    <img src="assets/images/ecom_1.png" alt="E-com Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/ecom_2.png" alt="E-com Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/ecom_3.png" alt="E-com Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/ecom_4.png" alt="E-com Image" class="pc-image">
                                 </div>
                             </div>
                         </div>
@@ -320,6 +322,59 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- Panel 6: qnn -->
+                <div class="feature-panel" data-panel="dashboard">
+                    <div class="feature-text">
+                        <h3>Hybrid Quantum Neural Network vs ANN</h3>
+                        <p>
+                            Comparative study of Artificial Neural Network (ANN) and Hybrid Quantum Neural Network (QNN)
+                            for classification tasks across multiple datasets.
+                        </p>
+                        <ul class="feature-bullets">
+                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg> Conducted experiments on Wine Quality, Banknote Authentication, and Leukemia
+                                datasets</li>
+                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg> Achieved 93.33% accuracy using QNN on high-dimensional Leukemia dataset</li>
+                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg> Evaluated models using accuracy, precision, recall, and F1-score under controlled
+                                conditions</li>
+                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg> Observed QNN outperforming ANN on high-dimensional data, while ANN remained
+                                efficient on lower-dimensional datasets</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual">
+                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
+                                class="fv-dot"></span></div>
+                        <div class="fv-body">
+                            <div class="privacy-grid">
+                                <div class="privacy-card">
+                                    <img src="assets/images/qnn_1.png" alt="QNN Image" class="pc-image">
+                                </div>
+                                <div class="privacy-card">
+                                    <img src="assets/images/qnn_2.png" alt="QNN Image" class="pc-image">
+                                </div>
+                                <div class="privacy-card">
+                                    <img src="assets/images/qnn_3.png" alt="QNN Image" class="pc-image">
+                                </div>
+                                <div class="privacy-card">
+                                    <img src="assets/images/qnn_4.png" alt="QNN Image" class="pc-image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
