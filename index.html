@@ -4,12 +4,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kharisteas Josan Sedi | Portfolio</title>
+    <title>Kharisteas Josan Sedi | ML & Backend Developer</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Portfolio of Kharisteas Josan Sedi — Informatics graduate specializing in Machine Learning and Backend Development. Experienced with Python, TensorFlow, Scikit-learn, and Laravel.">
+    <meta name="keywords"
+        content="Kharisteas Josan Sedi, Machine Learning, Backend Developer, Laravel, Python, TensorFlow, Scikit-learn, Portfolio, Yogyakarta">
+    <meta name="author" content="Kharisteas Josan Sedi">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (for LinkedIn, WhatsApp, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kharisteas Josan Sedi | ML & Backend Developer">
+    <meta property="og:description"
+        content="Informatics graduate specializing in Machine Learning and Backend Development. Open for internship and full-time opportunities.">
+    <meta property="og:image" content="assets/images/profil_webport.jpeg">
+    <meta property="og:url" content="">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kharisteas Josan Sedi | ML & Backend Developer">
+    <meta name="twitter:description"
+        content="Informatics graduate specializing in Machine Learning and Backend Development.">
+    <meta name="twitter:image" content="assets/images/profil_webport.jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -25,9 +49,21 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#aboutMe">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <div class="nav-mobile-actions">
+                    <a href="assets/cv/CV_Kharisteas_Josan_Sedi.pdf" download class="btn btn-primary">
+                        <i class="fa-solid fa-download"></i> Download CV
+                    </a>
+                </div>
             </ul>
+            <div class="nav-actions">
+                <a href="assets/cv/CV_Kharisteas_Josan_Sedi.pdf" download class="btn btn-primary nav-cv-btn">
+                    <i class="fa-solid fa-download"></i> Download CV
+                </a>
+            </div>
             <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
                 <span></span><span></span><span></span>
             </button>
@@ -38,11 +74,20 @@
     <section class="hero" id="home">
         <div class="hero-inner container">
             <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Open to Opportunities
+                </div>
                 <h1><span class="gradient-text">Kharisteas Josan Sedi</span></h1>
                 <p class="hero-desc">Machine Learning & Backend Developer</p>
+                <p class="hero-sub">Informatics graduate from Universitas Kristen Immanuel Yogyakarta. Building
+                    intelligent systems and robust web applications.</p>
                 <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary btn-lg">Look Projects <span
+                    <a href="#projects" class="btn btn-primary btn-lg">View Projects <span
                             class="btn-arrow">&rarr;</span></a>
+                    <a href="assets/cv/CV_Kharisteas_Josan_Sedi.pdf" download class="btn btn-secondary btn-lg">
+                        <i class="fa-solid fa-download"></i> Download CV
+                    </a>
                 </div>
             </div>
             <div class="hero-mockup">
@@ -61,13 +106,285 @@
                 <h2 class="section-title">Who I Am</h2>
 
                 <p class="about-text">
-                    I am a Informatics graduate with a strong interest in Machine Learning and Backend Development.
-                    I have experience in building machine learning models, processing real-world datasets, and
-                    developing
-                    web applications using Laravel. I enjoy solving problems through data and continuously improving my
-                    technical skills to build
-                    impactful solutions.
+                    I am an Informatics graduate from <strong>Universitas Kristen Immanuel Yogyakarta</strong>,
+                    completing my degree in 3.5 years with a GPA of <strong>3.76/4.00</strong> (graduated April 2026).
+                    I specialize in <strong>Machine Learning</strong> and <strong>Backend Development</strong>, with
+                    hands-on experience building deep learning models, processing real-world datasets, and developing
+                    full-stack web applications using Laravel. I enjoy solving complex problems through data and
+                    engineering, and I am continuously expanding my skills to build impactful, scalable solutions.
                 </p>
+
+                <div class="about-edu">
+                    <div class="edu-card fade-up">
+                        <span class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <div>
+                            <h4>S.Kom — Informatics</h4>
+                            <p>Universitas Kristen Immanuel Yogyakarta &nbsp;·&nbsp; 2022 – 2026</p>
+                            <span class="edu-badge">GPA 3.76 / 4.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+        <div class="container">
+            <div class="section-header fade-up">
+                <p class="section-label">Skills</p>
+                <h2 class="section-title">Tech Stack</h2>
+                <p class="section-desc">Technologies and tools I work with across machine learning and web development.
+                </p>
+            </div>
+
+            <div class="skills-grid fade-up">
+
+                <div class="skill-category">
+                    <h4 class="skill-cat-title"><i class="fa-solid fa-code"></i> Languages</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML / CSS</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h4 class="skill-cat-title"><i class="fa-solid fa-brain"></i> Machine Learning</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TensorFlow / Keras</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Qiskit (QNN)</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h4 class="skill-cat-title"><i class="fa-solid fa-server"></i> Web & Backend</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Laravel</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">REST API</span>
+                        <span class="skill-tag">MVC Architecture</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h4 class="skill-cat-title"><i class="fa-solid fa-wrench"></i> Tools</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git / GitHub</span>
+                        <span class="skill-tag">Jupyter Notebook</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Postman</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section class="section experience-section" id="experience">
+        <div class="container">
+            <div class="section-header fade-up">
+                <p class="section-label">Experience</p>
+                <h2 class="section-title">Background</h2>
+                <p class="section-desc">Work experience, bootcamp training, and organizational roles that shaped my
+                    professional foundation.</p>
+            </div>
+
+            <div class="exp-columns fade-up">
+
+                <!-- WORK EXPERIENCE -->
+                <div class="exp-group">
+                    <h3 class="exp-group-title">
+                        <span class="exp-group-icon">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </span>
+                        Professional Experience
+                    </h3>
+
+                    <div class="exp-timeline">
+
+                        <div class="exp-item">
+                            <div class="exp-dot"></div>
+
+                            <div class="exp-content">
+
+                                <div class="exp-header">
+                                    <h4>Food & Beverage Staff</h4>
+                                    <span class="exp-period">2024 – 2026</span>
+                                </div>
+
+                                <p class="exp-place">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    RM Dainang &middot; Yogyakarta
+                                </p>
+
+                                <p class="exp-desc">
+                                    Provided customer service and supported daily restaurant operations in a fast-paced
+                                    environment,
+                                    strengthening communication, teamwork, adaptability, and problem-solving skills.
+                                </p>
+
+                                <button class="exp-detail-btn" data-modal="dainangModal">
+                                    <i class="fa-solid fa-images"></i>
+                                    View Details
+                                </button>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- BOOTCAMP -->
+                <div class="exp-group">
+                    <h3 class="exp-group-title">
+                        <span class="exp-group-icon"><i class="fa-solid fa-laptop-code"></i></span>
+                        Academic Experience
+                    </h3>
+                    <div class="exp-timeline">
+                        <div class="exp-item">
+                            <div class="exp-dot"></div>
+                            <div class="exp-content">
+                                <div class="exp-header">
+                                    <h4>Database Teaching Assistant</h4>
+                                    <span class="exp-period">
+                                        2024
+                                    </span>
+                                </div>
+                                <p class="exp-place">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                    Advanced Database Course · Universitas Kristen Immanuel
+                                </p>
+                                <p class="exp-desc">
+                                    Designed weekly laboratory modules and mentored 25+ undergraduate students in an
+                                    Advanced Database course. Guided students from relational database fundamentals to
+                                    practical web-based implementation using SQL, PHP, MySQL, XAMPP, phpMyAdmin, and
+                                    Visual Studio Code while providing technical assistance throughout laboratory
+                                    sessions.
+                                </p>
+                                <button class="exp-detail-btn" data-modal="dbAssistantModal">
+                                    <i class="fa-solid fa-circle-info"></i>
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-dot"></div>
+                            <div class="exp-content">
+                                <div class="exp-header">
+                                    <h4>Machine Learning Engineer</h4>
+                                    <span class="exp-period">Feb 2025 – Jul 2025</span>
+                                </div>
+
+                                <p class="exp-place">
+                                    <i class="fa-solid fa-building"></i>
+                                    Coding Camp powered by DBS Foundation
+                                </p>
+
+                                <p class="exp-desc">
+                                    Successfully completed an intensive 900+ hour Machine Learning Engineering program
+                                    covering
+                                    supervised & unsupervised learning, deep learning, TensorFlow, NLP, computer vision,
+                                    model evaluation, and deployment while collaborating on an industry-based capstone
+                                    project.
+                                </p>
+
+                                <div class="bootcamp-highlights">
+                                    <span class="exp-badge"><i class="fa-solid fa-graduation-cap"></i> Full
+                                        Graduate</span>
+                                    <span class="exp-badge"><i class="fa-solid fa-star"></i> Capstone 91.6</span>
+                                    <span class="exp-badge"><i class="fa-solid fa-award"></i> Grade A</span>
+                                </div>
+
+                                <button class="certificate-btn" id="openCertificate">
+                                    <i class="fa-solid fa-file-pdf"></i>
+                                    View Certificate
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ORGANIZATIONAL -->
+                <div class="exp-group">
+                    <h3 class="exp-group-title">
+                        <span class="exp-group-icon"><i class="fa-solid fa-users"></i></span>
+                        Leadership & Community
+                    </h3>
+                    <div class="exp-timeline">
+                        <div class="exp-item">
+                            <div class="exp-dot"></div>
+                            <div class="exp-content">
+                                <div class="exp-header">
+                                    <h4>Programming Tutor</h4>
+                                    <span class="exp-period">2023 - 2024</span>
+                                </div>
+                                <p class="exp-place"><i class="fa-solid fa-building-columns"></i> Programming Study
+                                    Group (PSG) &middot; Universitas Kristen Immanuel</p>
+                                <p class="exp-desc">Mentored more than 40 students through the university's Programming
+                                    Study Group (PSG), delivering programming fundamentals in Java (OOP), HTML, CSS,
+                                    JavaScript, and Python. Simplified complex technical concepts into practical
+                                    learning sessions while fostering logical thinking and problem-solving skills.</p>
+                            </div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-dot"></div>
+                            <div class="exp-content">
+                                <div class="exp-header">
+                                    <h4>Event Coordinator (Basket Division)</h4>
+                                    <span class="exp-period">2024</span>
+                                </div>
+                                <p class="exp-place"><i class="fa-solid fa-building-columns"></i> Immanuel Cup &middot;
+                                    Universitas Kristen Immanuel</p>
+                                <p class="exp-desc">
+                                    Coordinated basketball competition operations for a university-wide sports event
+                                    involving approximately 80+ participants. Managed match scheduling, participant
+                                    coordination, and on-site event execution while ensuring smooth tournament
+                                    operations.</p>
+                            </div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-dot"></div>
+                            <div class="exp-content">
+                                <div class="exp-header">
+                                    <h4>Equipment Committee</h4>
+                                    <span class="exp-period">2024</span>
+                                </div>
+                                <p class="exp-place"><i class="fa-solid fa-building-columns"></i> Faculty Gathering
+                                    (Makrab) &middot; Universitas Kristen Immanuel</p>
+                                <p class="exp-desc">Managed equipment preparation and operational logistics for a
+                                    faculty gathering attended by approximately 50 participants. Coordinated venue
+                                    resources and ensured all facilities were prepared and operated efficiently
+                                    throughout the event.</p>
+                            </div>
+                        </div>
+                        <div class="exp-item">
+                            <div class="exp-dot"></div>
+                            <div class="exp-content">
+                                <div class="exp-header">
+                                    <h4>Consumption Committee</h4>
+                                    <span class="exp-period">2024</span>
+                                </div>
+                                <p class="exp-place"><i class="fa-solid fa-building-columns"></i> Campus & Mataram Canal
+                                    Clean-Up Program &middot; Universitas Kristen Immanuel</p>
+                                <p class="exp-desc">Supported logistical planning and volunteer services for an
+                                    environmental clean-up initiative involving
+                                    71 participants. Coordinated meal distribution, resource preparation, and on-site
+                                    operations while
+                                    collaborating with committee members to ensure smooth event execution.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
@@ -76,303 +393,1201 @@
     <section class="section projects-section" id="projects">
         <div class="container">
             <div class="section-header fade-up">
-                <p class="section-label">Projects</p>
-                <h2 class="section-title">My Selected Work</h2>
-                <p class="section-desc">A collection of projects in machine learning and web development that reflect my
-                    skills and experience.</p>
+                <div class="section-header fade-up">
+                    <p class="section-label">Projects</p>
+                    <h2 class="section-title">My Selected Work</h2>
+                    <p class="section-desc">A curated collection of software engineering, backend development,
+                        and machine learning projects demonstrating real-world problem solving,
+                        scalable architecture, and clean implementation.</p>
+                </div>
             </div>
 
             <div class="feature-tabs fade-up" role="tablist">
-                <button class="feature-tab active" data-tab="fnb" role="tab">Food and Beverage (web)</button>
-                <button class="feature-tab" data-tab="replay" role="tab">E-Commerce (web)</button>
-                <button class="feature-tab" data-tab="funnels" role="tab">SIBI</button>
-                <button class="feature-tab" data-tab="sdk" role="tab">Game Recommendation</button>
-                <button class="feature-tab" data-tab="privacy" role="tab">Star Classification</button>
-                <button class="feature-tab" data-tab="dashboard" role="tab">QNN</button>
+
+                <button class="feature-tab active" data-tab="navira">
+
+                    <li class="fa-solid fa-robot"></li>Navira AI
+
+                </button>
+
+                <button class="feature-tab" data-tab="replay">
+
+                    <li class="fa-solid fa-cart-shopping"></li>E-Commerce
+
+                </button>
+
+                <button class="feature-tab" data-tab="fnb">
+
+                    <li class="fa-solid fa-utensils"></li>Kedai MDP
+
+                </button>
+
+
+                <button class="feature-tab" data-tab="funnels">
+
+                    <li class="fa-solid fa-asl-interpreting"></li>SIBI Detection
+
+                </button>
+
+                <button class="feature-tab" data-tab="sdk">
+
+                    <li class="fa-solid fa-gamepad"></li>Game Recommendation
+
+                </button>
+
+                <button class="feature-tab" data-tab="privacy">
+
+                    <li class="fa-solid fa-star"></li>Star Classification
+
+                </button>
+
+                <button class="feature-tab" data-tab="dashboard">
+                    <li class="fa-solid fa-brain"></li> Hybrid QNN
+                </button>
+
             </div>
 
             <div class="feature-panels">
-                <!-- Panel 1: kedai mdp -->
-                <div class="feature-panel active" data-panel="fnb">
-                    <div class="feature-text">
-                        <h3>Kedai MDP (F&B) Web Application (Laravel)</h3>
-                        <p>
-                            A web-based food and beverage ordering system developed using Laravel and MySQL.
-                            The application provides customer ordering features, shopping cart management,
-                            menu administration, and order processing with role-based access for administrators
-                            and customers.
+                <!-- Panel 1 : Navira AI -->
+                <div class="feature-panel" id="navira">
 
-                        </p>
+                    <div class="feature-text">
+
+                        <div class="project-header">
+
+                            <div>
+                                <h3>Navira AI - AI Career Path Generator</h3>
+
+                                <p class="project-subtitle">
+                                    AI-powered career development platform that generates personalized learning
+                                    roadmaps,
+                                    identifies skill gaps, and recommends portfolio projects based on users'
+                                    career goals using Large Language Models (LLMs).
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="project-summary">
+                            Navira AI helps students, fresh graduates, and career switchers discover
+                            the most effective path toward their desired careers by leveraging AI to
+                            analyze their current skills, identify missing competencies, and generate
+                            structured career roadmaps with personalized recommendations.
+                        </div>
+
+                        <h4 class="project-section-title">
+                            Key Features
+                        </h4>
+
                         <ul class="feature-bullets">
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg>Built with Laravel 11, PHP, and MySQL following MVC architecture.</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg>Implemented authentication, role-based access control, and account management.
+                                </svg>
+
+                                Personalized AI Career Roadmap Generation
                             </li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg>Developed menu management, shopping cart, and order processing modules.</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg>Designed relational database structures and performed testing to ensure system
-                                reliability.</li>
-                        </ul>
-                    </div>
-                    <div class="feature-visual">
-                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
-                                class="fv-dot"></span></div>
-                        <div class="fv-body">
-                            <div class="privacy-grid">
-                                <div class="privacy-card">
-                                    <img src="assets/images/fnb_1.png" alt="FNB Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/fnb_2.png" alt="FNB Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/fnb_3.png" alt="FNB Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/fnb_4.png" alt="FNB Image" class="pc-image">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Panel 2: e-commerce -->
-                <div class="feature-panel" data-panel="replay">
-                    <div class="feature-text">
-                        <h3>E-Commerce Web App (Laravel)</h3>
-                        <p>Full-stack web application for smartphone sales with integrated shipping cost calculation.
-                        </p>
-                        <ul class="feature-bullets">
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Implemented core features: product listing, cart, checkout, and order management
+                                </svg>
+
+                                Skill Gap Analysis based on User Profiles
+
                             </li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg> Integrated RajaOngkir API for real-time shipping cost calculation</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                </svg>
+
+                                AI-powered Portfolio Project Recommendations
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5">
                                     <polyline points="20 6 9 17 4 12" />
-                                </svg> Designed relational database using MySQL and built admin panel for data
-                                management</li>
+                                </svg>
+
+                                Secure Server-side Integration with OpenRouter API
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Dynamic AI Response Rendering with Structured JSON Output
+
+                            </li>
+
                         </ul>
+
+
+                        <div class="project-links">
+                            <span class="tech-pill">Next.js</span>
+                            <span class="tech-pill">React</span>
+                            <span class="tech-pill">TypeScript</span>
+                            <span class="tech-pill">CSS</span>
+                            <span class="tech-pill">OpenRouter</span>
+                            <span class="tech-pill">LLM</span>
+                        </div>
+
+                        <div class="feature-actions" style="margin-top: 15px;">
+                            <a href="https://github.com/KharisteasJosan988/navira-ai.git" target="_blank"
+                                class="btn btn-outline">
+                                <i class="fa-brands fa-github"></i> View on GitHub
+                            </a>
+                        </div>
                     </div>
+
                     <div class="feature-visual">
-                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
-                                class="fv-dot"></span></div>
+
+                        <div class="fv-toolbar">
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                        </div>
+
+                        <div class="fv-body">
+
+                            <div class="privacy-grid">
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/navira_1.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/navira_2.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/navira_3.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/navira_4.png" class="pc-image project-image">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Panel 2 : Kedai MDP -->
+                <div class="feature-panel" id="fnb">
+
+                    <div class="feature-text">
+
+                        <div class="project-header">
+
+                            <div>
+                                <h3>Kedai MDP (F&B) Web Application</h3>
+
+                                <p class="project-subtitle">
+                                    Full-stack web application for digital restaurant ordering and administration
+                                    built using Laravel and MySQL.
+                                </p>
+                            </div>
+
+                            <!-- <span class="project-status completed">
+                                <i class="fa-solid fa-circle-check"></i>
+                                Completed
+                            </span> -->
+
+                        </div>
+
+
+                        <!-- <div class="project-meta">
+
+                            <div class="meta-item">
+                                <i class="fa-solid fa-user"></i>
+
+                                <div>
+                                    <span>Role</span>
+                                    <strong>Full Stack Developer</strong>
+                                </div>
+
+                            </div>
+
+                            <div class="meta-item">
+
+                                <i class="fa-solid fa-users"></i>
+
+                                <div>
+                                    <span>Team</span>
+                                    <strong>Individual</strong>
+                                </div>
+
+                            </div>
+
+                            <div class="meta-item">
+
+                                <i class="fa-solid fa-calendar"></i>
+
+                                <div>
+                                    <span>Duration</span>
+                                    <strong>3 Months</strong>
+                                </div>
+
+                            </div>
+
+                            <div class="meta-item">
+
+                                <i class="fa-solid fa-layer-group"></i>
+
+                                <div>
+                                    <span>Architecture</span>
+                                    <strong>MVC</strong>
+                                </div>
+
+                            </div>
+
+                        </div> -->
+
+
+                        <div class="project-summary">
+
+                            This application digitalizes restaurant operations by providing menu management,
+                            authentication, customer ordering, shopping cart, checkout,
+                            and administrative dashboards within a centralized web platform.
+
+                        </div>
+
+
+                        <h4 class="project-section-title">
+                            Key Features
+                        </h4>
+
+                        <ul class="feature-bullets">
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Authentication and Role-Based Authorization
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Menu & Category Management
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Shopping Cart & Checkout
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Order Management Dashboard
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Relational Database Design
+
+                            </li>
+
+                        </ul>
+
+
+                        <div class="project-links">
+                            <span class="tech-pill">Laravel</span>
+                            <span class="tech-pill">PHP</span>
+                            <span class="tech-pill">MySQL</span>
+                            <span class="tech-pill">Bootstrap</span>
+                        </div>
+
+                        <div class="feature-actions" style="margin-top: 15px;">
+                            <a href="https://github.com/KharisteasJosan988/ProjectKedaiMdp.git" target="_blank"
+                                class="btn btn-outline">
+                                <i class="fa-brands fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+
+
+
+                    <div class="feature-visual">
+
+                        <div class="fv-toolbar">
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                        </div>
+
+                        <div class="fv-body">
+
+                            <div class="privacy-grid">
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/fnb_1.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/fnb_2.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/fnb_3.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/fnb_4.png" class="pc-image project-image">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Panel 2 : E-Commerce -->
+                <div class="feature-panel" id="replay">
+
+                    <div class="feature-text">
+
+                        <div class="project-header">
+
+                            <div>
+
+                                <h3>Smartphone E-Commerce Platform</h3>
+
+                                <p class="project-subtitle">
+                                    Full-stack e-commerce web application built with Laravel,
+                                    featuring complete shopping workflow, shipping integration,
+                                    and admin management dashboard.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="project-summary">
+
+                            Developed a complete online smartphone store allowing customers
+                            to browse products, manage shopping carts, calculate shipping costs,
+                            complete checkout, and track orders while administrators manage
+                            products, categories, couriers, and transactions through an integrated dashboard.
+
+                        </div>
+
+
+                        <h4 class="project-section-title">
+                            Key Features
+                        </h4>
+
+                        <ul class="feature-bullets">
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Authentication & Role-Based Access
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Product, Category & Inventory Management
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Shopping Cart & Secure Checkout
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                RajaOngkir Shipping Cost API Integration
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                Order & Payment Management Dashboard
+                            </li>
+                        </ul>
+
+
+                        <div class="project-links">
+                            <span class="tech-pill">Laravel</span>
+                            <span class="tech-pill">PHP</span>
+                            <span class="tech-pill">MySQL</span>
+                            <span class="tech-pill">Bootstrap</span>
+                            <span class="tech-pill">RajaOngkir API</span>
+                        </div>
+
+                        <div class="feature-actions" style="margin-top:15px;">
+                            <a href="https://github.com/KharisteasJosan988/online_smartphone_store.git" target="_blank"
+                                class="btn btn-outline">
+                                <i class="fa-brands fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="feature-visual">
+                        <div class="fv-toolbar">
+                            <span class="fv-dot"></span>
+                            <span class="fv-dot"></span>
+                            <span class="fv-dot"></span>
+                        </div>
+
                         <div class="fv-body">
                             <div class="privacy-grid">
                                 <div class="privacy-card">
-                                    <img src="assets/images/ecom_1.png" alt="E-com Image" class="pc-image">
+                                    <img src="assets/images/ecom_1.png" class="pc-image project-image">
                                 </div>
+
                                 <div class="privacy-card">
-                                    <img src="assets/images/ecom_2.png" alt="E-com Image" class="pc-image">
+                                    <img src="assets/images/ecom_2.png" class="pc-image project-image">
                                 </div>
+
                                 <div class="privacy-card">
-                                    <img src="assets/images/ecom_3.png" alt="E-com Image" class="pc-image">
+                                    <img src="assets/images/ecom_3.png" class="pc-image project-image">
                                 </div>
+
                                 <div class="privacy-card">
-                                    <img src="assets/images/ecom_4.png" alt="E-com Image" class="pc-image">
+                                    <img src="assets/images/ecom_4.png" class="pc-image project-image">
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Panel 3: sibi -->
-                <div class="feature-panel" data-panel="funnels">
+                <!-- Panel 3 : SIBI Detection -->
+                <div class="feature-panel" id="funnels">
+
                     <div class="feature-text">
-                        <h3>Sign Language Recognition (SIBI)</h3>
-                        <p>Deep learning model for recognizing sign language gestures using CNN, handling both static
-                            and dynamic inputs.</p>
-                        <ul class="feature-bullets">
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Built dataset with 140+ images per class; dynamic gestures (J & Z) processed from
-                                video sequences</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Applied preprocessing & augmentation using OpenCV</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Achieved 74.6% accuracy across multiple gesture classes</li>
-                        </ul>
-                    </div>
-                    <div class="feature-visual">
-                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
-                                class="fv-dot"></span></div>
-                        <div class="fv-body">
-                            <div class="privacy-grid">
-                                <div class="privacy-card">
-                                    <img src="assets/images/sibi_1.png" alt="SIBI Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/sibi_2.png" alt="SIBI Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/sibi_3.png" alt="SIBI Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/sibi_4.png" alt="SIBI Image" class="pc-image">
-                                </div>
+
+                        <div class="project-header">
+
+                            <div>
+
+                                <h3>SIBI Sign Language Detection</h3>
+
+                                <p class="project-subtitle">
+                                    Deep learning web application for recognizing Indonesian
+                                    Sign Language (SIBI) using Convolutional Neural Networks
+                                    with real-time image prediction.
+                                </p>
+
                             </div>
+
+                        </div>
+
+
+                        <div class="project-summary">
+
+                            Developed an intelligent sign language recognition system that
+                            assists communication by automatically classifying Indonesian
+                            Sign Language (SIBI) alphabet gestures. The project includes
+                            dataset preparation, image preprocessing, CNN model training,
+                            and deployment into a web-based prediction platform.
+
+                        </div>
+
+
+                        <h4 class="project-section-title">
+                            Key Features
+                        </h4>
+
+                        <ul class="feature-bullets">
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                CNN-Based Image Classification
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Image Preprocessing & Data Augmentation
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Recognition of Static & Dynamic Gestures
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Web-Based Prediction Interface
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                TensorFlow Model Deployment
+                            </li>
+
+                        </ul>
+
+
+                        <div class="project-links">
+
+                            <span class="tech-pill">Python</span>
+
+                            <span class="tech-pill">TensorFlow</span>
+
+                            <span class="tech-pill">CNN</span>
+
+                            <span class="tech-pill">OpenCV</span>
+
+                            <span class="tech-pill">Flask</span>
+
+                        </div>
+
+
+                        <div class="feature-actions" style="margin-top:15px;">
+                            <a href="https://github.com/KharisteasJosan/capstone_sibi_web.git" target="_blank"
+                                class="btn btn-outline">
+                                <i class="fa-brands fa-github"></i> View on GitHub
+                            </a>
+                            <a href="https://capstone-sibi-web-wqi7.vercel.app/" target="_blank"
+                                class="btn btn-primary">
+                                <i class="fa-solid fa-globe"></i> Live Demo
+                            </a>
                         </div>
                     </div>
+
+
+
+                    <div class="feature-visual">
+
+                        <div class="fv-toolbar">
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                        </div>
+
+                        <div class="fv-body">
+
+                            <div class="privacy-grid">
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/sibi_1.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/sibi_2.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/sibi_3.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/sibi_4.png" class="pc-image project-image">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
-                <!-- Panel 4: game -->
-                <div class="feature-panel" data-panel="sdk">
+                <!-- Panel 4 : Game Recommendation -->
+                <div class="feature-panel" id="sdk">
+
                     <div class="feature-text">
-                        <h3>Game Recommendation System</h3>
-                        <p>Content-based filtering system to recommend games based on user preferences and metadata
-                            similarity.</p>
-                        <ul class="feature-bullets">
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Processed 27,000+ game records including genres and categories</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Applied TF-IDF and cosine similarity for feature extraction and similarity
-                                scoring</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Generated Top-N recommendations and evaluated performance using Precision@K</li>
-                        </ul>
-                    </div>
-                    <div class="feature-visual">
-                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
-                                class="fv-dot"></span></div>
-                        <div class="fv-body">
-                            <div class="privacy-grid">
-                                <div class="privacy-card">
-                                    <img src="assets/images/game_1.png" alt="Game Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/game_2.png" alt="Game Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/game_3.png" alt="Game Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/game_4.png" alt="Game Image" class="pc-image">
-                                </div>
+
+                        <div class="project-header">
+
+                            <div>
+
+                                <h3>Game Recommendation System</h3>
+
+                                <p class="project-subtitle">
+                                    Content-based recommendation system that suggests similar
+                                    games using metadata analysis, TF-IDF vectorization,
+                                    and cosine similarity.
+                                </p>
+
                             </div>
+
                         </div>
+
+
+                        <div class="project-summary">
+
+                            Built an intelligent recommendation engine capable of generating
+                            personalized game suggestions based on game metadata including
+                            genres, categories, and descriptive tags. The system applies
+                            Natural Language Processing techniques to calculate content
+                            similarity and recommend the most relevant games from a large dataset.
+
+                        </div>
+
+
+                        <h4 class="project-section-title">
+                            Key Features
+                        </h4>
+
+                        <ul class="feature-bullets">
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Content-Based Recommendation Engine
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                TF-IDF Feature Extraction Pipeline
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Cosine Similarity Ranking
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Top-N Recommendation Generation
+                            </li>
+
+                            <li>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+
+                                Recommendation Evaluation using Precision@K
+                            </li>
+
+                        </ul>
+
+
+                        <div class="project-links">
+
+                            <span class="tech-pill">Python</span>
+
+                            <span class="tech-pill">Pandas</span>
+
+                            <span class="tech-pill">Scikit-learn</span>
+
+                            <span class="tech-pill">TF-IDF</span>
+
+                            <span class="tech-pill">Cosine Similarity</span>
+
+                        </div>
+
                     </div>
+
+
+
+                    <div class="feature-visual">
+
+                        <div class="fv-toolbar">
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                        </div>
+
+                        <div class="fv-body">
+
+                            <div class="privacy-grid">
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/game_1.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/game_2.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/game_3.png" class="pc-image project-image">
+                                </div>
+
+                                <div class="privacy-card">
+                                    <img src="assets/images/game_4.png" class="pc-image project-image">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
-                <!-- Panel 5: star -->
-                <div class="feature-panel" data-panel="privacy">
+                <!-- Panel 5 : Star Classification -->
+                <div class="feature-panel" id="privacy">
+
                     <div class="feature-text">
-                        <h3>Star Classification Model</h3>
-                        <p>Machine learning model to classify stellar spectral types based on physical characteristics.
-                        </p>
-                        <ul class="feature-bullets">
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Trained Random Forest model using features: temperature, luminosity, radius, and
-                                distance</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Applied preprocessing including label encoding and feature scaling</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Achieved 100% accuracy with cross-validation, indicating strong feature
-                                separability</li>
-                        </ul>
-                    </div>
-                    <div class="feature-visual">
-                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
-                                class="fv-dot"></span></div>
-                        <div class="fv-body">
-                            <div class="privacy-grid">
-                                <div class="privacy-card">
-                                    <img src="assets/images/star_1.png" alt="Star Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/star_2.png" alt="Star Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/star_3.png" alt="Star Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/star_4.png" alt="Star Image" class="pc-image">
-                                </div>
+
+                        <div class="project-header">
+
+                            <div>
+
+                                <h3>Stellar Spectral Classification</h3>
+
+                                <p class="project-subtitle">
+                                    Machine learning model for classifying stellar spectral
+                                    types based on astrophysical characteristics using
+                                    Random Forest classification.
+                                </p>
+
                             </div>
+
+                        </div>
+
+
+                        <div class="project-summary">
+
+                            Developed a supervised machine learning model capable of
+                            classifying stars into seven spectral classes (O, B, A, F,
+                            G, K, and M) using observational astronomical features.
+                            The project demonstrates an end-to-end ML workflow including
+                            preprocessing, feature engineering, model training,
+                            evaluation, and performance analysis.
+
+                        </div>
+
+
+                        <h4 class="project-section-title">
+                            Key Features
+                        </h4>
+
+                        <ul class="feature-bullets">
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Stellar Spectral Type Classification
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Feature Engineering & Data Preprocessing
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Random Forest Model Training
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Model Evaluation using Accuracy,
+                                Precision, Recall & F1-Score
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Feature Importance Analysis
+
+                            </li>
+
+                        </ul>
+
+
+                        <div class="project-links">
+
+                            <span class="tech-pill">Python</span>
+
+                            <span class="tech-pill">Scikit-learn</span>
+
+                            <span class="tech-pill">Random Forest</span>
+
+                            <span class="tech-pill">Pandas</span>
+
+                            <span class="tech-pill">NumPy</span>
+
                         </div>
                     </div>
+
+
+
+                    <div class="feature-visual">
+
+                        <div class="fv-toolbar">
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                        </div>
+
+                        <div class="fv-body">
+
+                            <div class="privacy-grid">
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/star_1.png" class="pc-image project-image">
+
+                                </div>
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/star_2.png" class="pc-image project-image">
+
+                                </div>
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/star_3.png" class="pc-image project-image">
+
+                                </div>
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/star_4.png" class="pc-image project-image">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
-                <!-- Panel 6: qnn -->
-                <div class="feature-panel" data-panel="dashboard">
+                <!-- Panel 6 : Hybrid QNN -->
+                <div class="feature-panel" id="dashboard">
+
                     <div class="feature-text">
-                        <h3>Hybrid Quantum Neural Network vs ANN</h3>
-                        <p>
-                            Comparative study of Artificial Neural Network (ANN) and Hybrid Quantum Neural Network (QNN)
-                            for classification tasks across multiple datasets.
-                        </p>
-                        <ul class="feature-bullets">
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Conducted experiments on Wine Quality, Banknote Authentication, and Leukemia
-                                datasets</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Achieved 93.33% accuracy using QNN on high-dimensional Leukemia dataset</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Evaluated models using accuracy, precision, recall, and F1-score under controlled
-                                conditions</li>
-                            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5">
-                                    <polyline points="20 6 9 17 4 12" />
-                                </svg> Observed QNN outperforming ANN on high-dimensional data, while ANN remained
-                                efficient on lower-dimensional datasets</li>
-                        </ul>
-                    </div>
-                    <div class="feature-visual">
-                        <div class="fv-toolbar"><span class="fv-dot"></span><span class="fv-dot"></span><span
-                                class="fv-dot"></span></div>
-                        <div class="fv-body">
-                            <div class="privacy-grid">
-                                <div class="privacy-card">
-                                    <img src="assets/images/qnn_1.png" alt="QNN Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/qnn_2.png" alt="QNN Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/qnn_3.png" alt="QNN Image" class="pc-image">
-                                </div>
-                                <div class="privacy-card">
-                                    <img src="assets/images/qnn_4.png" alt="QNN Image" class="pc-image">
-                                </div>
+
+                        <div class="project-header">
+
+                            <div>
+
+                                <h3>Hybrid Quantum Neural Network Research</h3>
+
+                                <p class="project-subtitle">
+
+                                    Comparative research between Artificial Neural Networks
+                                    (ANN) and Hybrid Quantum Neural Networks (HQNN)
+                                    for supervised classification across multiple datasets.
+
+                                </p>
+
                             </div>
+
                         </div>
+
+
+                        <div class="project-summary">
+
+                            Conducted an experimental study evaluating the effectiveness
+                            of Hybrid Quantum Neural Networks against conventional
+                            Artificial Neural Networks using three benchmark datasets.
+                            The research investigates how quantum-enhanced learning
+                            performs on datasets with different dimensionality and
+                            complexity, providing insights into the practical potential
+                            of quantum machine learning.
+
+                        </div>
+
+
+                        <h4 class="project-section-title">
+
+                            Key Contributions
+
+                        </h4>
+
+
+                        <ul class="feature-bullets">
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Comparative Study of ANN and Hybrid Quantum Neural Networks
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Quantum Circuit Design using IBM Qiskit
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Experimental Evaluation on Wine Quality,
+                                Banknote Authentication,
+                                and Leukemia datasets
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Performance Analysis using Accuracy,
+                                Precision,
+                                Recall,
+                                and F1-Score
+
+                            </li>
+
+                            <li>
+
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.5">
+
+                                    <polyline points="20 6 9 17 4 12" />
+
+                                </svg>
+
+                                Published as a Peer-Reviewed Scientific Journal Article
+
+                            </li>
+
+                        </ul>
+
+
+                        <div class="project-links">
+
+                            <span class="tech-pill">Python</span>
+
+                            <span class="tech-pill">Qiskit</span>
+
+                            <span class="tech-pill">TensorFlow</span>
+
+                            <span class="tech-pill">Quantum ML</span>
+
+                            <span class="tech-pill">NumPy</span>
+
+                        </div>
+
+
+                        <div class="feature-actions" style="margin-top:15px;">
+                            <a href="https://ojs.stmik-banjarbaru.ac.id/index.php/jutisi/article/view/3485/1691"
+                                target="_blank" class="btn btn-outline">
+                                <i class="fa-solid fa-file-lines"></i> Read Publication
+                            </a>
+                        </div>
+
                     </div>
+
+
+
+                    <div class="feature-visual">
+
+                        <div class="fv-toolbar">
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                            <span class="fv-dot"></span>
+
+                        </div>
+
+                        <div class="fv-body">
+
+                            <div class="privacy-grid">
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/qnn_1.png" class="pc-image project-image">
+
+                                </div>
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/qnn_2.png" class="pc-image project-image">
+
+                                </div>
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/qnn_3.png" class="pc-image project-image">
+
+                                </div>
+
+                                <div class="privacy-card">
+
+                                    <img src="assets/images/qnn_4.png" class="pc-image project-image">
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
             </div>
@@ -384,8 +1599,8 @@
         <div class="container">
             <div class="stats-grid">
                 <div class="stat-item fade-up">
-                    <div class="stat-number" data-target="6" data-suffix="+">0</div>
-                    <div class="stat-label">Projects Completed</div>
+                    <div class="stat-number" data-target="10" data-suffix="+">0</div>
+                    <div class="stat-label">Projects Built</div>
                 </div>
 
                 <div class="stat-item fade-up">
@@ -394,8 +1609,8 @@
                 </div>
 
                 <div class="stat-item fade-up">
-                    <div class="stat-number" data-target="27000" data-suffix="+" data-comma="true">0</div>
-                    <div class="stat-label">Data Processed</div>
+                    <div class="stat-number" data-target="1.5" data-suffix="+" data-decimal="1">0</div>
+                    <div class="stat-label">Years Work Experience</div>
                 </div>
 
                 <div class="stat-item fade-up">
@@ -413,14 +1628,17 @@
                 <p class="section-label">Contact</p>
                 <h2 class="section-title">Let's Connect</h2>
                 <p class="section-desc">
-                    I'm open to opportunities, collaborations, or just a friendly chat.
+                    Interested in working together?
+                    <br>I'm currently open for internship,
+                    freelance, or full-time opportunities.
+                    Let's build something amazing together.
                 </p>
             </div>
 
             <div class="contact-simple fade-up">
 
                 <a href="mailto:zerojosan777@gmail.com" class="contact-card">
-                    <span class="contact-icon">📧</span>
+                    <span class="contact-icon"><i class="fa-regular fa-envelope"></i></span>
                     <div>
                         <h4>Email</h4>
                         <p>zerojosan777@gmail.com</p>
@@ -428,7 +1646,7 @@
                 </a>
 
                 <a href="https://wa.me/6288902347912" target="_blank" class="contact-card">
-                    <span class="contact-icon">💬</span>
+                    <span class="contact-icon"><i class="fa-brands fa-whatsapp"></i></span>
                     <div>
                         <h4>WhatsApp</h4>
                         <p>Chat directly</p>
@@ -437,7 +1655,7 @@
 
                 <a href="https://www.linkedin.com/in/kharisteas-josan-sedi-94729b345/" target="_blank"
                     class="contact-card">
-                    <span class="contact-icon">🔗</span>
+                    <span class="contact-icon"><i class="fa-brands fa-linkedin"></i></span>
                     <div>
                         <h4>LinkedIn</h4>
                         <p>Connect professionally</p>
@@ -445,7 +1663,7 @@
                 </a>
 
                 <a href="https://github.com/KharisteasJosan988" target="_blank" class="contact-card">
-                    <span class="contact-icon">💻</span>
+                    <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
                     <div>
                         <h4>GitHub</h4>
                         <p>View my projects</p>
@@ -460,13 +1678,319 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-row-bottom">
-                <p class="footer-copy">Built with passion by Kharisteas Josan Sedi 🚀</p>
+                <p class="footer-copy">© 2026 <strong>Kharisteas Josan Sedi</strong> · Built from scratch with HTML, CSS
+                    & JS</p>
+                <div style="display:flex;gap:12px;align-items:center;">
+                    <a href="https://www.linkedin.com/in/kharisteas-josan-sedi-94729b345/" target="_blank"
+                        style="color:var(--text-muted);font-size:18px;transition:color 0.25s;"
+                        onmouseover="this.style.color='#4F8EF7'" onmouseout="this.style.color='var(--text-muted)'"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/KharisteasJosan988" target="_blank"
+                        style="color:var(--text-muted);font-size:18px;transition:color 0.25s;"
+                        onmouseover="this.style.color='var(--text-primary)'"
+                        onmouseout="this.style.color='var(--text-muted)'"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:zerojosan777@gmail.com"
+                        style="color:var(--text-muted);font-size:18px;transition:color 0.25s;"
+                        onmouseover="this.style.color='var(--accent)'"
+                        onmouseout="this.style.color='var(--text-muted)'"><i class="fa-regular fa-envelope"></i></a>
+                </div>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- Certificate PDF Viewer -->
+    <div class="certificate-modal" id="certificateModal">
+        <div class="certificate-viewer">
+            <button class="close-certificate" aria-label="Close Certificate">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <object data="assets/certificates/[Coding Camp 2025] Certificate - MC240D5Y0801.pdf" type="application/pdf"
+                class="certificate-frame">
+                <iframe src="assets/certificates/[Coding Camp 2025] Certificate - MC240D5Y0801.pdf"
+                    class="certificate-frame">
+                </iframe>
+                <div class="certificate-fallback">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <h3>PDF Preview Not Supported</h3>
+                    <p>
+                        Your browser doesn't support embedded PDF viewing.
+                    </p>
+                    <a href="assets/certificates/[Coding Camp 2025] Certificate - MC240D5Y0801.pdf" target="_blank"
+                        class="download-pdf">
+                        Open Certificate
+                    </a>
+                </div>
+            </object>
+        </div>
+    </div>
 
+    <div class="image-modal" id="imageModal">
+        <span class="modal-close">
+            <i class="fa-solid fa-xmark"></i>
+        </span>
+        <button class="modal-prev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <img id="modalImage">
+        <button class="modal-next">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <div class="modal-counter"></div>
+    </div>
+
+    <div class="experience-modal" id="dainangModal">
+
+        <div class="experience-modal-content">
+
+            <button class="close-exp-modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- HEADER -->
+            <div class="modal-header">
+                <div>
+                    <span class="modal-company">
+                        RM Dainang • Yogyakarta
+                    </span>
+                    <h2>
+                        Food & Beverage Staff
+                    </h2>
+                </div>
+                <span class="modal-badge">
+                    2024 – 2026
+                </span>
+            </div>
+
+            <!-- GALLERY -->
+
+            <div class="gallery-wrapper">
+                <button class="gallery-btn prev">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="modal-gallery">
+                    <img src="assets/images/dainang_3.png">
+                    <img src="assets/images/dainang_4.jpeg">
+                    <img src="assets/images/dainang_2.jpeg">
+                    <img src="assets/images/dainang_5.jpeg">
+                </div>
+
+                <button class="gallery-btn next">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <p class="gallery-caption">
+                Daily activities and teamwork while supporting restaurant operations.
+            </p>
+
+            <!-- ABOUT -->
+
+            <section class="modal-section">
+                <h4>
+                    <i class="fa-solid fa-circle-info"></i>
+                    About This Experience
+                </h4>
+                <p>
+                    Worked in a fast-paced food and beverage environment,
+                    providing customer service, coordinating with kitchen and cashier teams,
+                    and supporting daily restaurant operations while maintaining service quality. This experience
+                    strengthened my communication,
+                    adaptability, teamwork, and ability to work effectively under pressure.
+                </p>
+            </section>
+
+            <!-- RESPONSIBILITIES -->
+
+            <section class="modal-section">
+                <h4>
+                    <i class="fa-solid fa-list-check"></i>
+                    Key Responsibilities
+                </h4>
+
+                <ul class="modal-list">
+                    <li>Provided excellent customer service throughout daily operations.</li>
+                    <li>Coordinated food orders with kitchen staff to ensure timely service.</li>
+                    <li>Handled customer requests and resolved service issues professionally.</li>
+                    <li>Maintained cleanliness and operational readiness of restaurant areas.</li>
+                    <li>Collaborated closely with teammates during peak business hours.</li>
+                </ul>
+            </section>
+
+            <!-- GROWTH -->
+            <section class="modal-section">
+                <h4>
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                    What I Learned
+                </h4>
+
+                <div class="modal-growth">
+                    Working in a customer-facing environment taught me how to communicate
+                    effectively, remain calm under pressure, adapt quickly to changing
+                    situations, and collaborate efficiently within a team. These transferable skills continue to support
+                    me when developing
+                    software projects and working with others.
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+            <section class="modal-section">
+                <h4>
+                    <i class="fa-solid fa-lightbulb"></i>
+                    Skills Developed
+                </h4>
+
+                <div class="modal-skills">
+                    <span>Customer Service</span>
+                    <span>Communication</span>
+                    <span>Teamwork</span>
+                    <span>Problem Solving</span>
+                    <span>Adaptability</span>
+                    <span>Time Management</span>
+                    <span>Discipline</span>
+                    <span>Responsibility</span>
+                </div>
+            </section>
+
+            <!-- HIGHLIGHT -->
+
+            <section class="modal-section">
+                <h4>
+                    <i class="fa-solid fa-award"></i>
+                    Career Highlights
+                </h4>
+
+                <div class="highlight-grid">
+                    <div class="highlight-card">
+                        <h3>1.5+</h3>
+                        <p>Years of Experience</p>
+                    </div>
+
+                    <div class="highlight-card">
+                        <h3>Fast</h3>
+                        <p>High-paced Environment</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h3>Daily</h3>
+                        <p>Team Collaboration</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- DATABASE TEACHING ASSISTANT MODAL -->
+
+    <div class="experience-modal" id="dbAssistantModal">
+
+        <div class="experience-modal-content academic-modal">
+
+            <span class="close-exp-modal">
+                <i class="fa-solid fa-xmark"></i>
+            </span>
+
+            <div class="modal-header">
+
+                <h3>Database Teaching Assistant</h3>
+
+                <span class="modal-badge">
+                    2024
+                </span>
+
+            </div>
+
+            <p class="modal-role">
+
+                Advanced Database Course · Universitas Kristen Immanuel
+
+            </p>
+
+            <div class="academic-overview">
+
+                <h4>Overview</h4>
+
+                <p>
+                    Designed weekly laboratory modules and mentored more than 25 undergraduate students in an Advanced
+                    Database course. Guided students from relational database fundamentals to practical web-based
+                    implementation using SQL, PHP, MySQL, XAMPP, phpMyAdmin, and Visual Studio Code while providing
+                    technical assistance throughout laboratory sessions.
+                </p>
+
+            </div>
+
+            <div class="academic-section">
+
+                <h4>Responsibilities</h4>
+
+                <ul class="academic-list">
+                    <li>Designed weekly laboratory learning modules</li>
+                    <li>Introduced relational database concepts and SQL fundamentals</li>
+                    <li>Demonstrated database integration in web applications</li>
+                    <li>Guided students through CRUD implementation using PHP & MySQL</li>
+                    <li>Provided debugging and troubleshooting support during practicum sessions</li>
+                    <li>Assisted students in understanding real-world database workflows</li>
+                </ul>
+
+            </div>
+
+            <div class="academic-section">
+
+                <h4>Technologies</h4>
+
+                <div class="modal-skills">
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                    <span>SQL</span>
+                    <span>XAMPP</span>
+                    <span>VS Code</span>
+                    <span>phpMyAdmin</span>
+                </div>
+
+            </div>
+
+            <div class="academic-section">
+
+                <h4>Skills Developed</h4>
+
+                <div class="modal-skills">
+                    <span>Teaching</span>
+                    <span>Mentoring</span>
+                    <span>Technical Documentation</span>
+                    <span>Database Design</span>
+                    <span>Communication</span>
+                    <span>Problem Solving</span>
+                </div>
+
+            </div>
+
+            <div class="academic-impact">
+
+                <div class="impact-card">
+                    <h3>25+</h3>
+                    <p>Students Mentored</p>
+                </div>
+
+                <div class="impact-card">
+                    <h3>10+</h3>
+                    <p>Learning Modules</p>
+                </div>
+
+                <div class="impact-card">
+                    <h3>100%</h3>
+                    <p>Hands-on Practice</p>
+                </div>
+
+            </div>
+
+            <div class="academic-footer">
+                <a href="assets/moduls/Modul Praktikum 2 Basis Data Lanjut.pdf" target="_blank" class="module-btn">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    View Sample Module
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
