@@ -2109,6 +2109,15 @@ a {
         max-width: none;
     }
 
+    .feature-panel {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .feature-visual {
+        order: -1;
+    }
+
     .exp-columns {
         grid-template-columns: 1fr;
         max-width: 560px;
@@ -2300,6 +2309,27 @@ a {
     .modal-header h2,
     .modal-header h3 {
         font-size: 22px;
+    }
+
+    .feature-text h3 {
+        font-size: 21px;
+    }
+
+    .fv-body {
+        padding: 14px;
+    }
+
+    .privacy-grid {
+        gap: 8px;
+    }
+
+    .privacy-card {
+        height: 110px;
+    }
+
+    .project-summary {
+        padding: 14px 16px;
+        font-size: 13px;
     }
 }
 
