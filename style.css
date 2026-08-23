@@ -644,6 +644,29 @@ a {
     margin-top: 0;
 }
 
+/* Mengatur kartu Tools agar melintang di tengah bawah */
+.skills-grid .skill-category.tools-category {
+    grid-column: 1 / -1;
+    /* Memspan dari kolom 1 sampai akhir */
+    justify-self: center;
+    /* Posisikan card di tengah grid */
+    width: 100%;
+    max-width: 580px;
+    /* Lebar maksimal disamakan agar seimbang */
+}
+
+/* Penyesuaian Responsif untuk Mobile */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid .skill-category.tools-category {
+        grid-column: auto;
+        max-width: 100%;
+    }
+}
+
 .skill-category {
     background: var(--surface-1);
     border: 1px solid var(--border-subtle);
@@ -2448,28 +2471,6 @@ a {
 
 }
 
-.project-container {
-
-    position: relative;
-
-    width: min(1180px, 100%);
-
-    max-height: 92vh;
-
-    overflow-y: auto;
-
-    background: #ffffff;
-
-    border-radius: 28px;
-
-    box-shadow:
-
-        0 40px 120px rgba(0, 0, 0, .25);
-
-    animation: modalUp .45s ease;
-
-}
-
 @keyframes modalUp {
 
     from {
@@ -2919,4 +2920,18 @@ a {
 
     border-radius: 20px;
 
+}
+
+/* Merapikan container tombol pada timeline pengalaman */
+.exp-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+/* Memastikan teks p di dalam project modal selalu terang */
+.project-section p,
+.contribution-card p {
+    color: var(--text-secondary) !important;
 }
